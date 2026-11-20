@@ -1,0 +1,10 @@
+*.exe
+*.o
+*.pyc
+__pycache__/
+.venv/
+.idea/
+.vscode/
+build/
+cmake-build-*/
+.ipynb_checkpoints/
